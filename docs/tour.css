@@ -166,6 +166,11 @@ code {
   direction: ltr !important;
 }
 
+[dir="rtl"] .page code {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
 [dir="rtl"] .page pre code  {
   display:block !important;
   text-align: left !important;

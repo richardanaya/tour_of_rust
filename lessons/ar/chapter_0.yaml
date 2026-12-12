@@ -1,17 +1,15 @@
-- title: >-
-    مرحبا بالعالم!
+- title: مرحبًا بالعالم!
   code: >-
     https://play.rust-lang.org/?version=stable&mode=debug&edition=2018&code=fn%20main()%20%7B%0A%20%20%20%20println!(%22Hello%2C%20%F0%9F%A6%80%22)%3B%0A%7D%0A
   content_markdown: |
-    <img src="/intro.png" alt="Welcome to the Tour of Rust" style="width: 100%; margin-bottom: 20px; border-radius: 10px;">
+    <img src="/intro.png" alt="مرحبًا بك في جولة في Rust" style="width: 100%; margin-bottom: 20px; border-radius: 10px;">
 
-    **عيد ميلاد سعيد للسنة 1 🎉**
+    **نحتفل بمرور ست سنوات على انطلاق الجولة 🎉**
 
-    مرحبا بكم في *دورة تعلم لغة رست (Rust)*. سيكون هذا المحتوى دليل خطوة بخطوة لتعلم ميزات لغة رست (Rust). رست في العادة هي لغة ذات منحى تعلم حاد (أي ستجد بعض الصعوبة في البداية ثم سيصبح الأمر أسهل فأسهل), ولكني آمل أن أستطيع إقناعك بوجود الكثير من المعلومات والمفاهيم يمكنك استكشافها قبل التطرق للأجزاء المعقدة.
+    أهلًا بك في *جولة في Rust*. سنتعرّف إلى اللغة خطوة خطوة من خلال أمثلة يمكنك تشغيلها وتعديلها. تشتهر Rust بصعوبة تعلّمها، لكن يمكنك كتابة الكثير من البرامج المفيدة قبل أن تحتاج إلى ميزاتها الأكثر تعقيدًا.
 
-    يمكنك أيضًا تصفح هذا الدليل بهذه اللغات:
+    يمكنك قراءة الجولة بلغات أخرى أيضًا:
 
-    
     * [Deutsch](00_de.html)
     * [English](index.html)
     * [Español](00_es.html)
@@ -32,9 +30,9 @@
     * [ภาษาไทย](00_th.html)
     * [Italian](00_it.html)
     * [Tiếng Việt](00_vi.html)
-    
-    إذا كانت لديك اقتراحات بشأن المحتوى أو ترغب في المساهمة في الترجمات، فاطلع على Tour of Rust's [github repository](https://github.com/richardanaya/tour_of_rust).
 
-    يمكنك التنقل في الدورة بإستخدام لوحة المفاتيح <span class="emoji">➡️</span> و <span class="emoji">⬅️</span>.
+    لديك اقتراح لتحسين أحد الدروس، أو تودّ المساهمة في الترجمة؟ ستجد ملفات الدروس في [مستودع الجولة على GitHub](https://github.com/richardanaya/tour_of_rust).
 
-    في هذا المثال الكلاسيكي نعرض كيف تدعم Rust لسلاسل النصية ذات الرمز الموحد (Unicode strings).
+    للتنقل بين الصفحات، استخدم السهمين <span class="emoji">⬅️</span> و<span class="emoji">➡️</span> على لوحة المفاتيح.
+
+    شغّل المثال الأول. سيظهر السلطعون 🦀 بجانب كلمة Hello لأن نصوص Rust تدعم Unicode.
